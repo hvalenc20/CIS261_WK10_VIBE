@@ -4,10 +4,10 @@ Valencia Williams
 CIS261
 Strayer University
 
-##Program Discription
+## Program Discription:
 This Python program manages student records, calculates grades, and stores student information for future use.
 
-##Program Features
+## Program Features:
 -Add student records
 -Display student records
 -Search for students
@@ -15,18 +15,18 @@ This Python program manages student records, calculates grades, and stores stude
 -Save student information to a text file
 -Retrieve previously saved student information 
 
-##Project File
+## Project File:
 -VIBE.py - Main Python Program
 -Student_grades.txt - Student data storage 
 -README.md - Project documentation
 
-##How to Run
+## How to Run:
 1. Open Github Codespaces
 2. Open the terminal
-3. Enter Python VIBE.py
+3. Enter python VIBE.py
 4. Follow the menu instructions
 
-##Development Tools
+## Development Tools:
 -Python
 -Github
 -GitHub Codespaces
